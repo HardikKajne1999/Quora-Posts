@@ -1,0 +1,1 @@
+After cloning the project with git clone command, and opening the folder in vs code, in the integrated terminal, type "npm install". This will automatically install all the packages used in the project and will create 'node_modules' directory. Later, just write "nodemon index.js" to run the project.
